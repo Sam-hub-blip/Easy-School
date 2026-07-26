@@ -1,0 +1,60 @@
+/* ==========================================================================
+   RevISE — Flashcards : cartes à retourner (effet 3D, boutons Je savais/Pas)
+   ========================================================================== */
+
+.fc-topbar {
+  display: flex; flex-wrap: wrap; gap: .75rem; align-items: center;
+  margin-bottom: 1rem;
+}
+.fc-topbar .select { width: auto; min-width: 180px; }
+.fc-boxes {
+  display: flex; gap: .4rem; margin-left: auto; align-items: center;
+}
+.fc-box {
+  display: inline-flex; flex-direction: column; align-items: center;
+  padding: .3rem .55rem; border-radius: var(--radius-sm);
+  font-size: .72rem; font-weight: 700; color: #fff;
+  min-width: 44px;
+}
+.fc-box .n { font-size: 1rem; }
+.fc-box--1 { background: var(--box1); }
+.fc-box--2 { background: var(--box2); }
+.fc-box--3 { background: var(--box3); }
+.fc-box--4 { background: var(--box4); }
+.fc-box--5 { background: var(--box5); }
+
+/* ---------- Stage 3D ---------- */
+.fc-stage {
+  perspective: 1200px;
+  height: 320px;
+  margin-bottom: 1rem;
+}
+@media (max-width: 640px) { .fc-stage { height: 280px; } }
+
+.fc-card {
+  position: relative; width: 100%; height: 100%;
+  transition: transform .5s cubic-bezier(.4,.2,.2,1);
+  transform-style: preserve-3d;
+  cursor: pointer;
+}
+.fc-card.is-flipped { transform: rotateY(180deg); }
+
+.fc-face {
+  position: absolute; inset: 0;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  background: var(--card);
+  box-shadow: var(--shadow-lg);
+  padding: 1.75rem;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  text-align: center; gap: .75rem;
+}
+.fc-face--back { transform: rotateY(180deg); background: var(--accent-soft); border-color: transparent; }
+.fc-face__label { font-size: .72rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--fg-muted); }
+.fc-face--back .fc-face__label { color: var(--accent); }
+.fc-face__text { font-size: 1.25rem; font-weight: 600; line-height: 1.4; }
+.fc-hint { font-size: .78rem; color: var(--fg-subtle); }
+
+.fc-controls { display: flex; gap: .6rem; justify-content: center; }
