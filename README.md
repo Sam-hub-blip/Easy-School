@@ -115,14 +115,20 @@ Règles importantes pour le JSON :
 
 👥 Auteurs
 
-Projet réalisé par [Vos Noms / Groupe X] — Promotion CS28.
-text
+Projet réalisé par
+ZONGO Samuel
+BAZIE Grace Pelagie
+KOURAOGO Oceane
+NABI Bassiratou 
+PALE Brice 
+— Promotion CS28.
+
  
   
  
  
 
-***
+
 
 **Pourquoi ce README est optimal ?**
 1. **Il justifie l'architecture :** Si le prof se demande pourquoi il y a un seul fichier `quiz.html`, le README l'explique dès le début (routage dynamique).
