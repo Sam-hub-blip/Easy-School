@@ -1,0 +1,164 @@
+{
+  "id": "mechanics-1",
+  "nom": "Mécanique — Newton & Énergie",
+  "subjectId": "physique",
+  "description": "Cinématique du point, lois de Newton, travail et énergie : les bases de la mécanique classique.",
+  "difficulte": "moyen",
+  "chapitres": [
+    {
+      "id": "ch1",
+      "titre": "Cinématique du point",
+      "description": "Position, vitesse, accélération, mouvements rectilignes uniformes et uniformément accélérés, chute libre."
+    },
+    {
+      "id": "ch2",
+      "titre": "Dynamique newtonienne",
+      "description": "Les trois lois de Newton, principe d'inertie, relation fondamentale de la dynamique et actions réciproques."
+    },
+    {
+      "id": "ch3",
+      "titre": "Énergie et travail",
+      "description": "Travail d'une force, énergie cinétique, énergie potentielle, théorème de l'énergie cinétique et conservation."
+    }
+  ],
+  "questions": [
+    {
+      "id": "mec-001",
+      "type": "qcm",
+      "question": "Dans un mouvement rectiligne uniforme (MRU), comment évolue la vitesse au cours du temps ?",
+      "choix": ["Elle est constante", "Elle croît linéairement", "Elle décroît", "Elle est nulle"],
+      "reponse": 0,
+      "explication": "Le MRU est défini par une vitesse constante : a = 0 et x(t) = v·t + x₀. C'est l'illustration du principe d'inertie (1ʳᵉ loi de Newton).",
+      "difficulte": "facile",
+      "chapitreId": "ch1"
+    },
+    {
+      "id": "mec-002",
+      "type": "qcm",
+      "question": "Pour une chute libre sans vitesse initiale, que vaut la vitesse après un temps t ? (g est le champ de pesanteur)",
+      "choix": ["v = g·t", "v = g/t", "v = ½·g·t²", "v = g·t²"],
+      "reponse": 0,
+      "explication": "En chute libre l'accélération est constante et vaut g, donc v(t) = a·t + v₀ = g·t (puisque v₀ = 0). La position, elle, vaut ½·g·t².",
+      "difficulte": "moyen",
+      "chapitreId": "ch1"
+    },
+    {
+      "id": "mec-003",
+      "type": "qcm",
+      "question": "Quelle est l'expression de la 2ᵉ loi de Newton dans un référentiel galiléen ?",
+      "choix": ["ΣF = m·a", "ΣF = 0", "ΣF = m·v", "ΣF = ½·m·v²"],
+      "reponse": 0,
+      "explication": "La somme des forces extérieures appliquées à un système est égale au produit de sa masse par son accélération : ΣF = m·a (relation fondamentale de la dynamique).",
+      "difficulte": "moyen",
+      "chapitreId": "ch2"
+    },
+    {
+      "id": "mec-004",
+      "type": "qcm",
+      "question": "Que dit la 3ᵉ loi de Newton (principe des actions réciproques) ?",
+      "choix": ["À toute action correspond une réaction opposée", "La somme des forces est nulle", "F = m·a", "F = G·m₁·m₂/r²"],
+      "reponse": 0,
+      "explication": "Si un corps A exerce une force F sur un corps B, alors B exerce sur A une force −F, de même intensité et de direction opposée. Les deux forces sont portées par la même droite.",
+      "difficulte": "facile",
+      "chapitreId": "ch2"
+    },
+    {
+      "id": "mec-005",
+      "type": "qcm",
+      "question": "Si la vitesse d'un objet double, son énergie cinétique est multipliée par :",
+      "choix": ["4", "2", "8", "1"],
+      "reponse": 0,
+      "explication": "Ec = ½·m·v² est quadratique en v. Si v devient 2v, alors Ec devient ½·m·(2v)² = 4·(½·m·v²) = 4·Ec.",
+      "difficulte": "difficile",
+      "chapitreId": "ch3"
+    },
+    {
+      "id": "mec-006",
+      "type": "qcm",
+      "question": "Quelle est l'unité légale d'énergie dans le Système International ?",
+      "choix": ["Le joule (J)", "Le watt (W)", "Le newton (N)", "Le pascal (Pa)"],
+      "reponse": 0,
+      "explication": "L'énergie se mesure en joules (J) dans le SI. 1 J = 1 N·m = 1 kg·m²·s⁻². Le watt est l'unité de puissance, le newton de force, le pascal de pression.",
+      "difficulte": "moyen",
+      "chapitreId": "ch3"
+    },
+    {
+      "id": "mec-007",
+      "type": "qcm",
+      "question": "Le travail W d'une force F constante sur un déplacement d s'exprime par :",
+      "choix": ["W = F·d·cos(θ)", "W = F·d·sin(θ)", "W = F/d", "W = F + d"],
+      "reponse": 0,
+      "explication": "Le travail est le produit scalaire W = F⃗ · d⃗ = F·d·cos(θ) où θ est l'angle entre la force et le déplacement. Si θ = 90°, le travail est nul (force perpendiculaire).",
+      "difficulte": "moyen",
+      "chapitreId": "ch3"
+    },
+    {
+      "id": "mec-008",
+      "type": "vrai_faux",
+      "question": "Dans le vide, deux corps de masses différentes lâchés sans vitesse initiale tombent à la même vitesse.",
+      "choix": ["Vrai", "Faux"],
+      "reponse": 0,
+      "explication": "Vrai. En l'absence de frottements, tous les corps ont la même accélération g quel que soit leur poids : la masse se simplifie dans m·g = m·a, d'où a = g pour tous.",
+      "difficulte": "facile",
+      "chapitreId": "ch1"
+    },
+    {
+      "id": "mec-009",
+      "type": "vrai_faux",
+      "question": "Le poids d'un objet dépend de sa masse et du champ de pesanteur local.",
+      "choix": ["Vrai", "Faux"],
+      "reponse": 0,
+      "explication": "Vrai. Le poids est une force P = m·g. Il dépend donc à la fois de la masse m et de l'intensité g du champ de pesanteur (qui varie avec l'altitude et la latitude).",
+      "difficulte": "moyen",
+      "chapitreId": "ch2"
+    },
+    {
+      "id": "mec-010",
+      "type": "vrai_faux",
+      "question": "En présence de frottements non conservatifs, l'énergie mécanique d'un système reste constante.",
+      "choix": ["Vrai", "Faux"],
+      "reponse": 1,
+      "explication": "Faux. Les forces de frottement sont non conservatives : elles dissipent de l'énergie (en chaleur). L'énergie mécanique Em = Ec + Ep diminue donc au cours du temps en présence de frottements.",
+      "difficulte": "difficile",
+      "chapitreId": "ch3"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "mec-fc1",
+      "recto": "Équation horaire d'un mouvement rectiligne uniforme (MRU) ?",
+      "verso": "x(t) = v·t + x₀ avec v constante (a = 0).",
+      "chapitreId": "ch1"
+    },
+    {
+      "id": "mec-fc2",
+      "recto": "Équations horaires d'un mouvement uniformément accéléré ?",
+      "verso": "v(t) = a·t + v₀ et x(t) = ½·a·t² + v₀·t + x₀.",
+      "chapitreId": "ch1"
+    },
+    {
+      "id": "mec-fc3",
+      "recto": "Énoncé de la 2ᵉ loi de Newton ?",
+      "verso": "Dans un référentiel galiléen : ΣF_ext = m·a (somme des forces = masse × accélération).",
+      "chapitreId": "ch2"
+    },
+    {
+      "id": "mec-fc4",
+      "recto": "Loi de la gravitation universelle (Newton) ?",
+      "verso": "F = G·m₁·m₂/r², avec G ≈ 6,67·10⁻¹¹ N·m²·kg⁻².",
+      "chapitreId": "ch2"
+    },
+    {
+      "id": "mec-fc5",
+      "recto": "Expression de l'énergie cinétique ?",
+      "verso": "Ec = ½·m·v² (en joules).",
+      "chapitreId": "ch3"
+    },
+    {
+      "id": "mec-fc6",
+      "recto": "Théorème de l'énergie cinétique ?",
+      "verso": "La variation d'énergie cinétique entre deux instants égale la somme des travaux des forces extérieures : ΔEc = ΣW(F).",
+      "chapitreId": "ch3"
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+/* ==========================================================================
+   RevISE — Quiz : moteur de quiz (timer, barre de progression, options)
+   ========================================================================== */
+
+/* ---------- Topbar : dots + timer ---------- */
+.quiz-topbar {
+  display: flex; align-items: center; gap: 1rem;
+  padding: .75rem 1rem;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+}
+.quiz-progress-dots { display: flex; gap: .35rem; flex-wrap: wrap; }
+.qdot {
+  width: 12px; height: 12px; border-radius: 50%;
+  background: var(--border-strong);
+  transition: background-color .2s, transform .2s;
+}
+.qdot.is-current { transform: scale(1.25); background: var(--accent, var(--fg)); box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent, var(--fg)) 25%, transparent); }
+.qdot.is-correct { background: var(--success); }
+.qdot.is-wrong { background: var(--danger); }
+.qdot.is-skipped { background: var(--warning); }
+
+.quiz-timer {
+  margin-left: auto;
+  display: inline-flex; align-items: center; gap: .4rem;
+  font-variant-numeric: tabular-nums;
+  font-weight: 700; font-size: 1.05rem;
+  padding: .35rem .7rem;
+  border-radius: var(--radius-sm);
+  background: var(--muted);
+}
+.quiz-timer.is-low { background: var(--danger-soft); color: var(--danger); }
+.quiz-timer svg { width: 18px; height: 18px; }
+
+/* ---------- Carte de question ---------- */
+.quiz-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  box-shadow: var(--shadow-md);
+}
+.quiz-card__qnum { font-size: .8rem; font-weight: 600; color: var(--fg-muted); margin-bottom: .35rem; }
+.quiz-card__question { font-size: 1.15rem; font-weight: 600; line-height: 1.45; margin-bottom: 1.25rem; }
+.quiz-card__diff { margin-bottom: 1rem; }
+
+/* ---------- Options ---------- */
+.quiz-options { display: flex; flex-direction: column; gap: .6rem; }
+.quiz-opt {
+  text-align: left;
+  padding: .85rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--bg-elev);
+  cursor: pointer;
+  display: flex; align-items: flex-start; gap: .7rem;
+  font-size: .95rem;
+  transition: border-color .15s, background-color .15s, transform .05s;
+}
+.quiz-opt:hover:not(:disabled) { border-color: var(--accent, var(--border-strong)); background: var(--muted); }
+.quiz-opt:active:not(:disabled) { transform: translateY(1px); }
+.quiz-opt__key {
+  flex-shrink: 0;
+  width: 26px; height: 26px; border-radius: 7px;
+  background: var(--muted); color: var(--fg);
+  display: grid; place-items: center;
+  font-weight: 700; font-size: .85rem;
+}
+.quiz-opt.is-selected { border-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+.quiz-opt.is-selected .quiz-opt__key { background: var(--accent); color: var(--accent-fg); }
+.quiz-opt.is-correct { border-color: var(--success); background: var(--success-soft); }
+.quiz-opt.is-correct .quiz-opt__key { background: var(--success); color: #fff; }
+.quiz-opt.is-wrong { border-color: var(--danger); background: var(--danger-soft); }
+.quiz-opt.is-wrong .quiz-opt__key { background: var(--danger); color: #fff; }
+.quiz-opt:disabled { cursor: default; }
+
+/* ---------- Explication ---------- */
+.quiz-explain {
+  margin-top: 1.25rem;
+  padding: 1rem;
+  border-radius: var(--radius-sm);
+  background: var(--info-soft);
+  border-left: 3px solid var(--info);
+  font-size: .9rem;
+}
+.quiz-explain strong { color: var(--info); }
+
+.quiz-actions { display: flex; gap: .6rem; justify-content: flex-end; margin-top: 1.5rem; }
+
+/* ---------- Résultat quiz ---------- */
+.result-hero {
+  text-align: center;
+  padding: 2rem 1.5rem;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-md);
+}
+.result-score {
+  font-size: 3rem; font-weight: 800; letter-spacing: -.03em;
+  background: linear-gradient(135deg, var(--accent-emerald), var(--accent-sky));
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+  line-height: 1;
+}
+.result-score small { font-size: 1.3rem; color: var(--fg-muted); -webkit-text-fill-color: var(--fg-muted); }
+.result-stats { display: flex; justify-content: center; gap: 2rem; margin-top: 1.25rem; flex-wrap: wrap; }
+.result-stat { text-align: center; }
+.result-stat .v { font-size: 1.4rem; font-weight: 700; }
+.result-stat .l { font-size: .78rem; color: var(--fg-muted); }

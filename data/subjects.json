@@ -1,0 +1,52 @@
+{
+  "subjects": [
+    {
+      "id": "maths",
+      "nom": "Mathématiques",
+      "icone": "Sigma",
+      "couleur": "emerald",
+      "description": "Algèbre linéaire et mathématiques financières.",
+      "moduleIds": ["algebra-2", "financial-math"]
+    },
+    {
+      "id": "physique",
+      "nom": "Physique",
+      "icone": "Atom",
+      "couleur": "amber",
+      "description": "Mécanique du point et des systèmes.",
+      "moduleIds": ["mechanics-1"]
+    },
+    {
+      "id": "informatique",
+      "nom": "Informatique",
+      "icone": "Code2",
+      "couleur": "rose",
+      "description": "Algorithmique et structures de données.",
+      "moduleIds": ["structures"]
+    },
+    {
+      "id": "maths-s2",
+      "nom": "Mathématiques S2",
+      "icone": "Sigma",
+      "couleur": "emerald",
+      "description": "Analyse avancée : intégrales, séries et convergence.",
+      "moduleIds": ["analysis-2"]
+    },
+    {
+      "id": "physique-s2",
+      "nom": "Physique S2",
+      "icone": "Atom",
+      "couleur": "amber",
+      "description": "Thermodynamique et transferts thermiques.",
+      "moduleIds": ["thermodynamique"]
+    },
+    {
+      "id": "informatique-s2",
+      "nom": "Informatique S2",
+      "icone": "Code2",
+      "couleur": "rose",
+      "description": "Programmation C et algorithmique avancée.",
+      "moduleIds": ["algo", "prog-c"]
+    }
+  ]
+}

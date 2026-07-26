@@ -1,69 +1,66 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="fr" data-theme="light">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Quiz - Revision Hub</title>
-    <link rel="stylesheet" href="css/common.css">
-    <link rel="stylesheet" href="css/quiz.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RevISE — Accueil</title>
+  <link rel="stylesheet" href="css/common.css" />
+  <link rel="stylesheet" href="css/home.css" />
+  <script src="js/theme.js"></script>
 </head>
 <body>
-    <header>
-        <nav class="navbar">
-            <a href="index.html">Revision Hub</a>
-        </nav>
-    </header>
+  <div class="app-shell">
+    <div data-header-slot></div>
 
-    <main class="quiz-container">
-        
-        <div id="quiz-setup" class="setup-box">
-            <h1>Configuration du Quiz</h1>
-            <p>Chapitre sélectionné : <span id="chapter-name">Chargement...</span></p>
-            
-            <label for="num-questions">Nombre de questions :</label>
-            <select id="num-questions">
-                <option value="5">5 questions</option>
-                <option value="10" selected>10 questions</option>
-                <option value="15">15 questions</option>
-            </select>
-            <br><br>
-            
-            <label for="quiz-mode">Mode :</label>
-            <select id="quiz-mode">
-                <option value="entrainement">Entraînement (Explications affichées)</option>
-                <option value="examen">Examen (Chronométré, sans explications)</option>
-            </select>
-            <br><br>
-            
-            <button id="start-quiz-btn" class="btn-primary">Démarrer le Quiz</button>
+    <main class="app-main">
+      <div class="page-head">
+        <h1>Bienvenue sur RevISE</h1>
+        <p>Votre compagnon de révision : quiz, flashcards (méthode Leitner) et suivi statistique. Choisissez une matière pour commencer.</p>
+      </div>
+
+      <!-- Barre de recherche de matières -->
+      <div class="search-bar mb-4">
+        <span class="search-bar__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        </span>
+        <input
+          type="search"
+          id="subject-search"
+          class="search-bar__input"
+          placeholder="Rechercher une matière…"
+          autocomplete="off"
+          aria-label="Rechercher une matière"
+        />
+        <button
+          type="button"
+          id="search-clear"
+          class="search-bar__clear"
+          aria-label="Effacer la recherche"
+          style="display:none"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+
+      <!-- Grille des semestres et matières -->
+      <section aria-labelledby="subjects-title">
+        <div class="row-between mb-4">
+          <h2 id="subjects-title" class="font-semibold" style="font-size:1.05rem;">Matières</h2>
+          <span id="subjects-count" class="text-muted text-sm"></span>
         </div>
-
-        <div id="quiz-game" class="hidden">
-            <div class="quiz-header">
-                <div id="timer-display" class="timer">Temps : 00:00</div>
-                <div id="question-counter" class="counter">Question 1/X</div>
-            </div>
-
-            <div id="question-text" class="question-text">Chargement de la question...</div>
-            
-            <div id="options-container" class="options-container"></div>
-
-            <div id="explanation-box" class="explanation-box hidden">
-                <h3>Explication :</h3>
-                <p id="explanation-text"></p>
-                <button id="next-question-btn" class="btn-primary">Question suivante</button>
-            </div>
+        <div id="subjects-grid" class="grid">
+          <div class="card"><div class="skeleton" style="height:44px;width:44px;border-radius:10px"></div><div class="skeleton" style="height:18px;width:60%"></div><div class="skeleton" style="height:14px;width:100%"></div><div class="skeleton" style="height:14px;width:80%"></div></div>
+          <div class="card"><div class="skeleton" style="height:44px;width:44px;border-radius:10px"></div><div class="skeleton" style="height:18px;width:60%"></div><div class="skeleton" style="height:14px;width:100%"></div><div class="skeleton" style="height:14px;width:80%"></div></div>
+          <div class="card"><div class="skeleton" style="height:44px;width:44px;border-radius:10px"></div><div class="skeleton" style="height:18px;width:60%"></div><div class="skeleton" style="height:14px;width:100%"></div><div class="skeleton" style="height:14px;width:80%"></div></div>
         </div>
-
-        <div id="quiz-results" class="results-box hidden">
-            <h1>Quiz Terminé !</h1>
-            <p>Votre score final : <span id="final-score">0</span> / <span id="total-questions">0</span></p>
-            <button onclick="window.location.href='index.html'" class="btn-primary">Retour à l'accueil</button>
-        </div>
-
+      </section>
     </main>
 
-    <script src="js/storage.js"></script>
-    <script src="js/quiz.js"></script>
+    <div data-footer-slot></div>
+  </div>
+
+  <script src="js/toast.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/home.js"></script>
 </body>
 </html>

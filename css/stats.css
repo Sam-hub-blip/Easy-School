@@ -1,0 +1,36 @@
+/* ==========================================================================
+   RevISE — Stats : tableau de bord (cartes KPI, graphiques, tableaux)
+   ========================================================================== */
+
+.stats-grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+.chart-card {
+  background: var(--card); border: 1px solid var(--border);
+  border-radius: var(--radius); padding: 1.25rem; box-shadow: var(--shadow-sm);
+}
+.chart-card h3 { font-size: .95rem; font-weight: 600; margin-bottom: .85rem; display: flex; align-items: center; gap: .5rem; }
+.chart-card h3 svg { width: 16px; height: 16px; color: var(--fg-muted); }
+.chart-wrap { position: relative; height: 240px; }
+
+.kpi-row { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); margin-bottom: 1.25rem; }
+.kpi {
+  background: var(--card); border: 1px solid var(--border);
+  border-radius: var(--radius); padding: 1rem; box-shadow: var(--shadow-sm);
+}
+.kpi .v { font-size: 1.6rem; font-weight: 700; letter-spacing: -.02em; }
+.kpi .l { font-size: .78rem; color: var(--fg-muted); }
+.kpi .v.is-accent { color: var(--accent, var(--fg)); }
+
+.table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: var(--radius); }
+table.data {
+  width: 100%; border-collapse: collapse; font-size: .88rem;
+  background: var(--card);
+}
+table.data th, table.data td { padding: .65rem .8rem; text-align: left; border-bottom: 1px solid var(--border); white-space: nowrap; }
+table.data th { background: var(--muted); font-weight: 600; color: var(--fg-muted); font-size: .78rem; text-transform: uppercase; letter-spacing: .04em; }
+table.data tbody tr:last-child td { border-bottom: none; }
+table.data tbody tr:hover { background: var(--muted); }
+
+.empty-state {
+  text-align: center; padding: 3rem 1rem; color: var(--fg-muted);
+}
+.empty-state svg { width: 48px; height: 48px; margin: 0 auto .75rem; color: var(--fg-subtle); }

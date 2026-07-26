@@ -1,0 +1,164 @@
+{
+  "id": "algebra-2",
+  "nom": "Algèbre Linéaire",
+  "subjectId": "maths",
+  "description": "Matrices, déterminants, espaces vectoriels et applications linéaires : les fondements de l'algèbre linéaire au niveau universitaire.",
+  "difficulte": "moyen",
+  "chapitres": [
+    {
+      "id": "ch1",
+      "titre": "Matrices et opérations",
+      "description": "Définition d'une matrice, addition, produit matriciel, transposée, trace et matrice identité."
+    },
+    {
+      "id": "ch2",
+      "titre": "Déterminants",
+      "description": "Calcul du déterminant en dimension 2 et 3, propriétés, lien avec l'inversibilité."
+    },
+    {
+      "id": "ch3",
+      "titre": "Espaces vectoriels et applications linéaires",
+      "description": "Sous-espaces, base, dimension, noyau, image, rang et isomorphismes."
+    }
+  ],
+  "questions": [
+    {
+      "id": "alg-001",
+      "type": "qcm",
+      "question": "Si A est une matrice 2×3 et B une matrice 3×4, quelles sont les dimensions du produit AB ?",
+      "choix": ["2×4", "3×3", "2×3", "4×2"],
+      "reponse": 0,
+      "explication": "Le produit AB existe car le nombre de colonnes de A (3) égale le nombre de lignes de B (3). Le résultat a les dimensions de A en lignes (2) et de B en colonnes (4), donc 2×4.",
+      "difficulte": "facile",
+      "chapitreId": "ch1"
+    },
+    {
+      "id": "alg-002",
+      "type": "qcm",
+      "question": "Quelle propriété la trace vérifie-t-elle pour deux matrices carrées A et B de même taille ?",
+      "choix": ["tr(AB) = tr(BA)", "tr(AB) = tr(A)·tr(B)", "tr(AB) = 0", "tr(AB) = tr(A) + tr(B)"],
+      "reponse": 0,
+      "explication": "La trace est invariante par commutation du produit : tr(AB) = tr(BA). Cela découle du fait que Σ A[i,k]B[k,i] = Σ B[k,i]A[i,k] après réindexation.",
+      "difficulte": "moyen",
+      "chapitreId": "ch1"
+    },
+    {
+      "id": "alg-003",
+      "type": "qcm",
+      "question": "Quel est le déterminant de la matrice diagonale [[2,0],[0,3]] ?",
+      "choix": ["6", "5", "0", "1"],
+      "reponse": 0,
+      "explication": "Pour une matrice 2×2 [[a,b],[c,d]], det = ad − bc = 2·3 − 0·0 = 6. Plus généralement, le déterminant d'une matrice diagonale est le produit des coefficients diagonaux.",
+      "difficulte": "facile",
+      "chapitreId": "ch2"
+    },
+    {
+      "id": "alg-004",
+      "type": "qcm",
+      "question": "À quelle condition une matrice carrée A est-elle inversible ?",
+      "choix": ["det(A) ≠ 0", "det(A) = 0", "A est symétrique", "tr(A) = 0"],
+      "reponse": 0,
+      "explication": "Une matrice carrée est inversible si et seulement si son déterminant est non nul. C'est le critère fondamental d'inversibilité.",
+      "difficulte": "moyen",
+      "chapitreId": "ch2"
+    },
+    {
+      "id": "alg-005",
+      "type": "qcm",
+      "question": "Que vaut le déterminant de la matrice [[1,2,3],[4,5,6],[7,8,9]] ?",
+      "choix": ["0", "1", "-1", "9"],
+      "reponse": 0,
+      "explication": "Les trois lignes sont en progression arithmétique : L3 = 2·L2 − L1, donc les lignes sont liées et le déterminant est nul.",
+      "difficulte": "difficile",
+      "chapitreId": "ch2"
+    },
+    {
+      "id": "alg-006",
+      "type": "qcm",
+      "question": "Quelle est la dimension de l'espace vectoriel ℝ³ ?",
+      "choix": ["3", "2", "1", "Infini"],
+      "reponse": 0,
+      "explication": "ℝ³ admet la base canonique {(1,0,0), (0,1,0), (0,0,1)} composée de 3 vecteurs, donc dim(ℝ³) = 3.",
+      "difficulte": "moyen",
+      "chapitreId": "ch3"
+    },
+    {
+      "id": "alg-007",
+      "type": "qcm",
+      "question": "Le noyau d'une application linéaire f : E → F est :",
+      "choix": ["Un sous-espace vectoriel de E", "Un sous-espace vectoriel de F", "Un sous-ensemble fini", "Un sous-groupe non commutatif"],
+      "reponse": 0,
+      "explication": "ker(f) = {x ∈ E | f(x) = 0} est un sous-espace vectoriel de l'espace de départ E. Il contient toujours le vecteur nul.",
+      "difficulte": "difficile",
+      "chapitreId": "ch3"
+    },
+    {
+      "id": "alg-008",
+      "type": "vrai_faux",
+      "question": "La matrice identité commute avec toute matrice carrée de même taille.",
+      "choix": ["Vrai", "Faux"],
+      "reponse": 0,
+      "explication": "Pour toute matrice carrée A de taille n, A·Iₙ = Iₙ·A = A. La matrice identité est l'élément neutre du produit matriciel et commute donc avec toutes les matrices.",
+      "difficulte": "facile",
+      "chapitreId": "ch1"
+    },
+    {
+      "id": "alg-009",
+      "type": "vrai_faux",
+      "question": "Le déterminant d'une matrice triangulaire vaut toujours 1.",
+      "choix": ["Vrai", "Faux"],
+      "reponse": 1,
+      "explication": "Faux. Le déterminant d'une matrice triangulaire (supérieure ou inférieure) est le produit des coefficients diagonaux, par exemple det([[2,1],[0,3]]) = 2·3 = 6, pas 1.",
+      "difficulte": "moyen",
+      "chapitreId": "ch2"
+    },
+    {
+      "id": "alg-010",
+      "type": "vrai_faux",
+      "question": "Si det(A) = 0, alors la matrice A est inversible.",
+      "choix": ["Vrai", "Faux"],
+      "reponse": 1,
+      "explication": "Faux. C'est l'inverse : A est inversible si et seulement si det(A) ≠ 0. Si det(A) = 0, la matrice n'est pas inversible (le système AX = b n'a pas de solution unique).",
+      "difficulte": "difficile",
+      "chapitreId": "ch2"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "alg-fc1",
+      "recto": "Comment se calcule le coefficient (i,j) du produit matriciel AB ?",
+      "verso": "(AB)[i,j] = Σₖ A[i,k]·B[k,j] (somme sur l'indice k commun).",
+      "chapitreId": "ch1"
+    },
+    {
+      "id": "alg-fc2",
+      "recto": "Qu'est-ce que la trace d'une matrice carrée ?",
+      "verso": "La somme de ses coefficients diagonaux : tr(A) = Σᵢ A[i,i].",
+      "chapitreId": "ch1"
+    },
+    {
+      "id": "alg-fc3",
+      "recto": "Formule du déterminant d'une matrice 2×2 [[a,b],[c,d]] ?",
+      "verso": "det = ad − bc.",
+      "chapitreId": "ch2"
+    },
+    {
+      "id": "alg-fc4",
+      "recto": "Lien entre déterminant et inversibilité ?",
+      "verso": "A est inversible ⇔ det(A) ≠ 0.",
+      "chapitreId": "ch2"
+    },
+    {
+      "id": "alg-fc5",
+      "recto": "Définition d'une application linéaire f : E → F ?",
+      "verso": "f(u + v) = f(u) + f(v) et f(λu) = λ·f(u) pour tous u, v ∈ E et λ ∈ ℝ.",
+      "chapitreId": "ch3"
+    },
+    {
+      "id": "alg-fc6",
+      "recto": "Énoncé du théorème du rang ?",
+      "verso": "Pour f : E → F linéaire avec E de dimension finie : dim(E) = rg(f) + dim(ker(f)).",
+      "chapitreId": "ch3"
+    }
+  ]
+}

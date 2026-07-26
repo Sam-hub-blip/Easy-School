@@ -1,0 +1,164 @@
+{
+  "id": "algo",
+  "nom": "Algorithmique — Complexité & Tris",
+  "subjectId": "informatique",
+  "description": "Complexité algorithmique, tris (fusion, rapide, insertion), récursivité et paradigme diviser-pour-régner.",
+  "difficulte": "moyen",
+  "chapitres": [
+    {
+      "id": "ch1",
+      "titre": "Complexité algorithmique",
+      "description": "Notation grand O, complexité temporelle et spatiale, meilleur/pire/moyen cas, analyse asymptotique."
+    },
+    {
+      "id": "ch2",
+      "titre": "Algorithmes de tri",
+      "description": "Tri par sélection, insertion, à bulles, fusion et rapide ; stabilité, complexité et tri en place."
+    },
+    {
+      "id": "ch3",
+      "titre": "Récursivité et diviser-pour-régner",
+      "description": "Fonctions récursives, récurrences, théorème maître, programmation dynamique et algorithmes diviser-pour-régner."
+    }
+  ],
+  "questions": [
+    {
+      "id": "algo-001",
+      "type": "qcm",
+      "question": "Quelle est la complexité temporelle d'une recherche linéaire (séquentielle) dans un tableau de taille n ?",
+      "choix": ["O(n)", "O(1)", "O(log n)", "O(n²)"],
+      "reponse": 0,
+      "explication": "On parcourt le tableau élément par élément dans le pire des cas, donc n opérations : complexité O(n). Le meilleur cas (élément en première position) est O(1).",
+      "difficulte": "facile",
+      "chapitreId": "ch1"
+    },
+    {
+      "id": "algo-002",
+      "type": "qcm",
+      "question": "Quelle est la complexité de la recherche dichotomique dans un tableau trié de taille n ?",
+      "choix": ["O(log n)", "O(n)", "O(1)", "O(n²)"],
+      "reponse": 0,
+      "explication": "À chaque étape, on divise la zone de recherche par 2. Le nombre d'étapes est donc log₂(n), soit une complexité O(log n).",
+      "difficulte": "moyen",
+      "chapitreId": "ch1"
+    },
+    {
+      "id": "algo-003",
+      "type": "qcm",
+      "question": "Quelle est la complexité moyenne du tri rapide (quicksort) ?",
+      "choix": ["O(n log n)", "O(n²)", "O(n)", "O(log n)"],
+      "reponse": 0,
+      "explication": "En moyenne, quicksort a une complexité O(n log n). Le pire cas (pivot systématiquement le pire) est O(n²), mais en pratique il est très efficace.",
+      "difficulte": "moyen",
+      "chapitreId": "ch2"
+    },
+    {
+      "id": "algo-004",
+      "type": "qcm",
+      "question": "Quelle est la complexité dans le pire cas du tri fusion (merge sort) ?",
+      "choix": ["O(n log n)", "O(n²)", "O(n)", "O(log n)"],
+      "reponse": 0,
+      "explication": "Le tri fusion divise le tableau en deux (log n niveaux) puis fusionne chaque niveau en O(n), donc O(n log n) dans tous les cas (meilleur = pire = moyen).",
+      "difficulte": "difficile",
+      "chapitreId": "ch2"
+    },
+    {
+      "id": "algo-005",
+      "type": "qcm",
+      "question": "Quelle est la complexité temporelle de la fonction Fibonacci récursive naive fib(n) = fib(n−1) + fib(n−2) ?",
+      "choix": ["O(2ⁿ)", "O(n)", "O(n log n)", "O(n²)"],
+      "reponse": 0,
+      "explication": "La version récursive naive recalcule de nombreux sous-problèmes : sa complexité est exponentielle, de l'ordre de O(φⁿ) ≈ O(2ⁿ). Une version mémoisée descend en O(n).",
+      "difficulte": "moyen",
+      "chapitreId": "ch3"
+    },
+    {
+      "id": "algo-006",
+      "type": "qcm",
+      "question": "D'après le théorème maître, que vaut la complexité de T(n) = 2·T(n/2) + O(n) ?",
+      "choix": ["O(n log n)", "O(n²)", "O(n)", "O(log² n)"],
+      "reponse": 0,
+      "explication": "Ici a = 2, b = 2, f(n) = O(n). On a n^(log_b a) = n¹ = n, donc f(n) = Θ(n^(log_b a)) : cas 2 du théorème maître, et T(n) = O(n log n). C'est la complexité du tri fusion.",
+      "difficulte": "difficile",
+      "chapitreId": "ch3"
+    },
+    {
+      "id": "algo-007",
+      "type": "qcm",
+      "question": "Qu'est-ce qu'un tri stable ?",
+      "choix": ["Il conserve l'ordre relatif des éléments de clés égales", "Il trie en place sans mémoire supplémentaire", "Il utilise toujours moins de n comparaisons", "Il ne nécessite pas de comparaisons"],
+      "reponse": 0,
+      "explication": "Un tri est stable s'il préserve l'ordre relatif des éléments qui ont des clés égales. Le tri fusion et le tri par insertion sont stables ; le tri rapide ne l'est pas en général.",
+      "difficulte": "facile",
+      "chapitreId": "ch2"
+    },
+    {
+      "id": "algo-008",
+      "type": "vrai_faux",
+      "question": "La complexité O(1) signifie que le temps d'exécution est constant, indépendant de la taille de l'entrée.",
+      "choix": ["Vrai", "Faux"],
+      "reponse": 0,
+      "explication": "Vrai. O(1) désigne une complexité constante : l'algorithme effectue un nombre fixe d'opérations quelle que soit la taille n de l'entrée (ex. accès à un élément d'un tableau par indice).",
+      "difficulte": "facile",
+      "chapitreId": "ch1"
+    },
+    {
+      "id": "algo-009",
+      "type": "vrai_faux",
+      "question": "Le tri à bulles a une complexité O(n log n) dans le pire cas.",
+      "choix": ["Vrai", "Faux"],
+      "reponse": 1,
+      "explication": "Faux. Le tri à bulles a une complexité quadratique O(n²) dans le pire cas (et en moyenne), car il faut jusqu'à n−1 passes de n−1 comparaisons. Ce n'est pas un tri efficace sur grands tableaux.",
+      "difficulte": "moyen",
+      "chapitreId": "ch2"
+    },
+    {
+      "id": "algo-010",
+      "type": "vrai_faux",
+      "question": "La programmation dynamique évite de recalculer les sous-problèmes en mémorisant leurs solutions.",
+      "choix": ["Vrai", "Faux"],
+      "reponse": 0,
+      "explication": "Vrai. La programmation dynamique (mémoisation ou approche bottom-up) stocke les solutions des sous-problèmes déjà résolus, ce qui transforme par exemple Fibonacci de O(2ⁿ) à O(n).",
+      "difficulte": "difficile",
+      "chapitreId": "ch3"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "algo-fc1",
+      "recto": "Définition de la complexité asymptotique ?",
+      "verso": "Comportement du temps d'exécution (ou de l'espace) quand n → ∞, noté avec la notation grand O.",
+      "chapitreId": "ch1"
+    },
+    {
+      "id": "algo-fc2",
+      "recto": "Complexité de la recherche dichotomique ?",
+      "verso": "O(log n) : à chaque étape, la taille de la zone est divisée par 2.",
+      "chapitreId": "ch1"
+    },
+    {
+      "id": "algo-fc3",
+      "recto": "Complexité du tri fusion (pire cas) ?",
+      "verso": "O(n log n) : log n niveaux de division × n opérations de fusion par niveau.",
+      "chapitreId": "ch2"
+    },
+    {
+      "id": "algo-fc4",
+      "recto": "Qu'est-ce qu'un tri stable ?",
+      "verso": "Un tri qui conserve l'ordre relatif des éléments de clés égales (ex. tri fusion, tri insertion).",
+      "chapitreId": "ch2"
+    },
+    {
+      "id": "algo-fc5",
+      "recto": "Principe du paradigme diviser-pour-régner ?",
+      "verso": "1) Diviser le problème en sous-problèmes, 2) résoudre récursivement, 3) combiner les solutions.",
+      "chapitreId": "ch3"
+    },
+    {
+      "id": "algo-fc6",
+      "recto": "Théorème maître pour T(n) = a·T(n/b) + f(n) ?",
+      "verso": "On compare f(n) à n^(log_b a) pour distinguer trois cas et en déduire T(n) (typiquement O(n^log_b a), O(n^log_b a log n) ou O(f(n))).",
+      "chapitreId": "ch3"
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "id": "thermodynamique",
+  "nom": "Thermodynamique — Principes & Cycles",
+  "subjectId": "physique",
+  "description": "Gaz parfait, premier et second principes, transformations, entropie et machines thermiques (cycles de Carnot, rendements).",
+  "difficulte": "difficile",
+  "chapitres": [
+    {
+      "id": "ch1",
+      "titre": "Gaz parfait et premier principe",
+      "description": "Équation d'état des gaz parfaits, énergie interne, premier principe de la thermodynamique et transformations usuelles."
+    },
+    {
+      "id": "ch2",
+      "titre": "Second principe et entropie",
+      "description": "Énoncé du second principe, fonction d'état entropie, transformations réversibles et irréversibles, adiabatiques."
+    },
+    {
+      "id": "ch3",
+      "titre": "Cycles thermodynamiques et machines",
+      "description": "Machines thermiques, cycle de Carnot, rendement maximal, moteurs, réfrigérateurs et pompes à chaleur."
+    }
+  ],
+  "questions": [
+    {
+      "id": "th-001",
+      "type": "qcm",
+      "question": "Quelle est l'équation d'état du gaz parfait ?",
+      "choix": ["P·V = n·R·T", "P·V = n·R", "P = n·R·T", "P·V/T = n·R²·T"],
+      "reponse": 0,
+      "explication": "Pour n moles de gaz parfait : P·V = n·R·T, avec R ≈ 8,314 J·mol⁻¹·K⁻¹ la constante des gaz parfaits. P en pascals, V en m³, T en kelvins.",
+      "difficulte": "facile",
+      "chapitreId": "ch1"
+    },
+    {
+      "id": "th-002",
+      "type": "qcm",
+      "question": "Comment s'écrit le premier principe de la thermodynamique pour un système fermé ?",
+      "choix": ["ΔU = Q + W", "ΔU = Q − W", "ΔU = W", "ΔU = Q·W"],
+      "reponse": 0,
+      "explication": "La variation d'énergie interne ΔU d'un système fermé est égale à la somme de la chaleur Q et du travail W qu'il reçoit de l'extérieur : ΔU = Q + W. (Convention : reçus positivement.)",
+      "difficulte": "moyen",
+      "chapitreId": "ch1"
+    },
+    {
+      "id": "th-003",
+      "type": "qcm",
+      "question": "Pour un gaz parfait, l'énergie interne U dépend :",
+      "choix": ["Uniquement de la température", "Uniquement de la pression", "Uniquement du volume", "De la pression et du volume"],
+      "reponse": 0,
+      "explication": "Pour un gaz parfait (loi de Joule), U ne dépend que de la température : U = U(T). C'est pourquoi ΔU = 0 sur une transformation isotherme d'un gaz parfait.",
+      "difficulte": "moyen",
+      "chapitreId": "ch1"
+    },
+    {
+      "id": "th-004",
+      "type": "qcm",
+      "question": "Selon le second principe, comment évolue l'entropie de l'univers au cours d'une transformation réelle ?",
+      "choix": ["Elle augmente (ΔS ≥ 0)", "Elle reste constante", "Elle diminue", "Elle peut fluctuer librement"],
+      "reponse": 0,
+      "explication": "Pour toute transformation réelle (irréversible), l'entropie de l'univers augmente : ΔS_univers > 0. Elle reste constante seulement pour une transformation idéale réversible.",
+      "difficulte": "difficile",
+      "chapitreId": "ch2"
+    },
+    {
+      "id": "th-005",
+      "type": "qcm",
+      "question": "Que vaut l'échange de chaleur Q lors d'une transformation adiabatique ?",
+      "choix": ["Q = 0", "W = 0", "T = 0", "P = 0"],
+      "reponse": 0,
+      "explication": "Une transformation adiabatique est définie par l'absence d'échange de chaleur avec l'extérieur : Q = 0. Le premier principe devient alors ΔU = W.",
+      "difficulte": "moyen",
+      "chapitreId": "ch2"
+    },
+    {
+      "id": "th-006",
+      "type": "qcm",
+      "question": "Au cours d'une transformation isotherme d'un gaz parfait :",
+      "choix": ["La température reste constante", "La pression reste constante", "Le volume reste constant", "La chaleur échangée est nulle"],
+      "reponse": 0,
+      "explication": "Une transformation isotherme se fait à température constante (T = cste). Pour un gaz parfait, ΔU = 0 donc Q = −W : toute la chaleur reçue est convertie en travail.",
+      "difficulte": "facile",
+      "chapitreId": "ch2"
+    },
+    {
+      "id": "th-007",
+      "type": "qcm",
+      "question": "Quel est le rendement maximal d'un moteur fonctionnant entre une source chaude T_c et une source froide T_f (cycle de Carnot) ?",
+      "choix": ["1 − T_c/T_f", "1 − T_f/T_c", "T_c/T_f", "T_f/T_c"],
+      "reponse": 1,
+      "explication": "Le rendement de Carnot est η_max = 1 − T_froide/T_chaude = 1 − T_f/T_c (avec T_c > T_f). C'est le rendement maximal possible entre ces deux sources, jamais atteint en pratique.",
+      "difficulte": "difficile",
+      "chapitreId": "ch3"
+    },
+    {
+      "id": "th-008",
+      "type": "vrai_faux",
+      "question": "L'énergie interne d'un gaz parfait ne dépend que de sa température.",
+      "choix": ["Vrai", "Faux"],
+      "reponse": 0,
+      "explication": "Vrai. C'est la première loi de Joule : pour un gaz parfait, U = U(T) ne dépend que de la température. Sur une isotherme, ΔU = 0.",
+      "difficulte": "facile",
+      "chapitreId": "ch1"
+    },
+    {
+      "id": "th-009",
+      "type": "vrai_faux",
+      "question": "Une transformation adiabatique réversible d'un gaz parfait est isentropique (l'entropie reste constante).",
+      "choix": ["Vrai", "Faux"],
+      "reponse": 0,
+      "explication": "Vrai. Pour une transformation adiabatique réversible, ΔS = ∫δQ/T = 0 car Q = 0 et T > 0. L'entropie est donc constante : on parle de transformation isentropique.",
+      "difficulte": "moyen",
+      "chapitreId": "ch2"
+    },
+    {
+      "id": "th-010",
+      "type": "vrai_faux",
+      "question": "Le rendement d'une machine thermique réelle peut dépasser 100 %.",
+      "choix": ["Vrai", "Faux"],
+      "reponse": 1,
+      "explication": "Faux. Le rendement η = |W|/Q_chaude est toujours inférieur ou égal au rendement de Carnot η_max = 1 − T_f/T_c < 1. Aucune machine ne peut avoir un rendement supérieur à 100 %, ce qui violerait le second principe.",
+      "difficulte": "difficile",
+      "chapitreId": "ch3"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "th-fc1",
+      "recto": "Équation d'état du gaz parfait ?",
+      "verso": "P·V = n·R·T avec R ≈ 8,314 J·mol⁻¹·K⁻¹ (P en Pa, V en m³, T en K).",
+      "chapitreId": "ch1"
+    },
+    {
+      "id": "th-fc2",
+      "recto": "Énoncé du premier principe ?",
+      "verso": "ΔU = Q + W : la variation d'énergie interne égale la somme de la chaleur et du travail reçus.",
+      "chapitreId": "ch1"
+    },
+    {
+      "id": "th-fc3",
+      "recto": "Énoncé du second principe (pour l'univers) ?",
+      "verso": "ΔS_univers ≥ 0, avec égalité uniquement pour une transformation réversible.",
+      "chapitreId": "ch2"
+    },
+    {
+      "id": "th-fc4",
+      "recto": "Définition d'une transformation adiabatique ?",
+      "verso": "Q = 0 : aucun échange de chaleur avec l'extérieur (paroi calorifugée).",
+      "chapitreId": "ch2"
+    },
+    {
+      "id": "th-fc5",
+      "recto": "Rendement maximal d'un cycle de Carnot ?",
+      "verso": "η_max = 1 − T_froide/T_chaude (températures en kelvin).",
+      "chapitreId": "ch3"
+    },
+    {
+      "id": "th-fc6",
+      "recto": "Différence entre un moteur et un réfrigérateur ?",
+      "verso": "Moteur : fournit du travail (W < 0). Réfrigérateur : reçoit du travail (W > 0) pour extraire la chaleur d'une source froide.",
+      "chapitreId": "ch3"
+    }
+  ]
+}

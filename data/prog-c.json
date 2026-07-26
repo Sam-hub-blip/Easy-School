@@ -1,0 +1,152 @@
+{
+  "id": "prog-c",
+  "nom": "Programmation C",
+  "subjectId": "informatique-s2",
+  "description": "Bases du langage C : types, structures de contrôle, fonctions, pointeurs et gestion mémoire.",
+  "difficulte": "moyen",
+  "chapitres": [
+    { "id": "ch1", "titre": "Types, variables et opérateurs", "description": "Types fondamentaux du C, déclaration et initialisation de variables, opérateurs arithmétiques, logiques et de bits, priorité des opérateurs." },
+    { "id": "ch2", "titre": "Structures de contrôle", "description": "Instructions conditionnelles if/else/switch, boucles for, while et do-while, break, continue et goto." },
+    { "id": "ch3", "titre": "Fonctions et pointeurs", "description": "Déclaration et définition de fonctions, passage par valeur et par adresse, pointeurs, arithmétique des pointeurs, allocation dynamique malloc/free." }
+  ],
+  "questions": [
+    {
+      "id": "pc-01",
+      "type": "qcm",
+      "question": "Quel est le résultat de l'expression 7 % 3 en C ?",
+      "choix": ["1", "2", "3", "0"],
+      "reponse": 0,
+      "explication": "L'opérateur % (modulo) retourne le reste de la division entière. 7 divisé par 3 donne 2 avec un reste de 1, donc 7 % 3 = 1.",
+      "difficulte": "facile",
+      "chapitreId": "ch1"
+    },
+    {
+      "id": "pc-02",
+      "type": "qcm",
+      "question": "Quelle est la taille en octets d'un int sur une architecture 32 bits standard ?",
+      "choix": ["4 octets", "2 octets", "8 octets", "1 octet"],
+      "reponse": 0,
+      "explication": "En C, la taille d'un int est généralement de 4 octets (32 bits) sur les architectures modernes, pouvant stocker des valeurs de −2^31 à 2^31−1 en signed int. Elle dépend toutefois de l'implémentation.",
+      "difficulte": "facile",
+      "chapitreId": "ch1"
+    },
+    {
+      "id": "pc-03",
+      "type": "qcm",
+      "question": "Que vaut l'expression (5 > 3) && (2 < 1) en C ?",
+      "choix": ["0 (false)", "1 (true)", "-1", "Une erreur de compilation"],
+      "reponse": 0,
+      "explication": "L'opérateur && (ET logique) nécessite que les deux opérandes soient vrais. (5 > 3) vaut 1 mais (2 < 1) vaut 0, donc 1 && 0 = 0. En C, false est représenté par 0.",
+      "difficulte": "moyen",
+      "chapitreId": "ch1"
+    },
+    {
+      "id": "pc-04",
+      "type": "qcm",
+      "question": "Quelle fonction de la bibliothèque standard permet de lire un entier depuis l'entrée standard en C ?",
+      "choix": ["scanf", "printf", "getchar", "fgets"],
+      "reponse": 0,
+      "explication": "scanf(\"%d\", &n) lit un entier depuis stdin et le stocke dans la variable n. printf sert à l'affichage, getchar lit un caractère, fgets lit une chaîne de caractères.",
+      "difficulte": "facile",
+      "chapitreId": "ch1"
+    },
+    {
+      "id": "pc-05",
+      "type": "qcm",
+      "question": "Quelle est la différence principale entre while et do-while en C ?",
+      "choix": ["do-while exécute le corps au moins une fois", "while exécute le corps au moins une fois", "Il n'y a aucune différence", "while ne fonctionne qu'avec des entiers"],
+      "reponse": 0,
+      "explication": "La boucle do-while teste la condition après l'exécution du corps, garantissant au moins une exécution. La boucle while teste la condition avant, et peut ne jamais exécuter le corps.",
+      "difficulte": "moyen",
+      "chapitreId": "ch2"
+    },
+    {
+      "id": "pc-06",
+      "type": "qcm",
+      "question": "Que se passe-t-il si on oublie l'instruction break dans un case d'un switch en C ?",
+      "choix": ["L'exécution continue dans le case suivant (fallthrough)", "Le programme se compile avec une erreur", "Seul le case correspondant est exécuté", "Le switch est ignoré"],
+      "reponse": 0,
+      "explication": "Sans break, après l'exécution du case correspondant, le programme « tombe » (fallthrough) dans le case suivant et exécute son code aussi. Ce comportement est voulu dans certains cas mais souvent source de bogues.",
+      "difficulte": "difficile",
+      "chapitreId": "ch2"
+    },
+    {
+      "id": "pc-07",
+      "type": "qcm",
+      "question": "Si int a = 5, int *p = &a;, que vaut *p ?",
+      "choix": ["5", "L'adresse de a", "0", "Une erreur de compilation"],
+      "reponse": 0,
+      "explication": "p est un pointeur contenant l'adresse de a (&a). L'opérateur de déréférencement *p accède à la valeur stockée à cette adresse, c'est-à-dire la valeur de a, qui est 5.",
+      "difficulte": "moyen",
+      "chapitreId": "ch3"
+    },
+    {
+      "id": "pc-08",
+      "type": "vrai_faux",
+      "question": "En C, les tableaux sont passés par référence aux fonctions.",
+      "choix": ["Vrai", "Faux"],
+      "reponse": 0,
+      "explication": "Vrai. En C, quand on passe un tableau à une fonction, on passe en réalité l'adresse de son premier élément (pointeur). Toute modification du tableau dans la fonction affecte le tableau original.",
+      "difficulte": "moyen",
+      "chapitreId": "ch3"
+    },
+    {
+      "id": "pc-09",
+      "type": "vrai_faux",
+      "question": "La fonction malloc initialise automatiquement la mémoire allouée à zéro.",
+      "choix": ["Vrai", "Faux"],
+      "reponse": 1,
+      "explication": "Faux. malloc alloue de la mémoire sans l'initialiser : son contenu est indéterminé. Pour obtenir de la mémoire initialisée à zéro, il faut utiliser calloc.",
+      "difficulte": "difficile",
+      "chapitreId": "ch3"
+    },
+    {
+      "id": "pc-10",
+      "type": "vrai_faux",
+      "question": "L'opérateur sizeof est évalué à l'exécution (runtime) en C.",
+      "choix": ["Vrai", "Faux"],
+      "reponse": 1,
+      "explication": "Faux. sizeof est un opérateur évalué à la compilation (compile-time) sauf pour les tableaux à taille variable (VLAs en C99). Pour les types et tableaux de taille fixe, le résultat est connu à la compilation.",
+      "difficulte": "difficile",
+      "chapitreId": "ch1"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "pc-fc1",
+      "recto": "Quels sont les types fondamentaux du C ?",
+      "verso": "char (1 octet), short, int, long (entiers signés) ; float, double (flottants) ; _Bool (booléen). Tous ont une version unsigned.",
+      "chapitreId": "ch1"
+    },
+    {
+      "id": "pc-fc2",
+      "recto": "Différence entre = et == en C ?",
+      "verso": "= est l'opérateur d'affectation (assigne une valeur). == est l'opérateur de comparaison d'égalité (retourne 1 si égal, 0 sinon). Les confondre est une erreur fréquente.",
+      "chapitreId": "ch1"
+    },
+    {
+      "id": "pc-fc3",
+      "recto": "Syntaxe générale de la boucle for en C ?",
+      "verso": "for (initialisation ; condition ; incrémentation) { corps; }. Ex. : for (int i = 0; i < n; i++) { ... }",
+      "chapitreId": "ch2"
+    },
+    {
+      "id": "pc-fc4",
+      "recto": "Qu'est-ce qu'un pointeur en C ?",
+      "verso": "Une variable qui stocke l'adresse mémoire d'une autre variable. Déclaration : type *nom; Accès à l'adresse : &variable. Déréférencement : *pointeur.",
+      "chapitreId": "ch3"
+    },
+    {
+      "id": "pc-fc5",
+      "recto": "Différence entre passage par valeur et passage par adresse ?",
+      "verso": "Par valeur : la fonction reçoit une copie (modifications locales). Par adresse (pointeur) : la fonction accède à la variable originale via son adresse, permettant sa modification.",
+      "chapitreId": "ch3"
+    },
+    {
+      "id": "pc-fc6",
+      "recto": "Comment allouer et libérer de la mémoire dynamiquement en C ?",
+      "verso": "Allocation : ptr = malloc(taille * sizeof(type)); — Libération : free(ptr); — Toujours vérifier si malloc a retourné NULL et toujours libérer après usage.",
+      "chapitreId": "ch3"
+    }
+  ]
+}
