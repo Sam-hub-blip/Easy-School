@@ -122,15 +122,3 @@ KOURAOGO Oceane
 NABI Bassiratou 
 PALE Brice 
 — Promotion CS28.
-
- 
-  
- 
- 
-
-
-
-**Pourquoi ce README est optimal ?**
-1. **Il justifie l'architecture :** Si le prof se demande pourquoi il y a un seul fichier `quiz.html`, le README l'explique dès le début (routage dynamique).
-2. **Il met un pansement sur la blessure du `fetch` :** Au lieu de cacher que le double-clic ne marche pas, on l'assume fièrement dans une section "ATTENTION" en expliquant *pourquoi* (sécurité CORS). Ça prouve que vous comprenez le web.
-3. **Il est maintenable :** La section "Comment ajouter des questions" permet à n'importe qui dans le groupe de remplir les fichiers JSON sans casser le code.
