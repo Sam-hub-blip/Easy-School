@@ -1,0 +1,164 @@
+{
+  "id": "structures",
+  "nom": "Structures de Données",
+  "subjectId": "informatique",
+  "description": "Listes chaînées, piles, files, arbres binaires de recherche et tables de hachage : les structures fondamentales.",
+  "difficulte": "facile",
+  "chapitres": [
+    {
+      "id": "ch1",
+      "titre": "Listes, piles et files",
+      "description": "Listes chaînées, piles (LIFO) et files (FIFO) : structures linéaires et leurs opérations de base."
+    },
+    {
+      "id": "ch2",
+      "titre": "Arbres",
+      "description": "Arbres binaires, arbres binaires de recherche (ABR), parcours (préfixe, infixe, postfixe) et équilibrage."
+    },
+    {
+      "id": "ch3",
+      "titre": "Tables de hachage",
+      "description": "Fonctions de hachage, collisions, chaînage et adressage ouvert, complexité moyenne et pire cas."
+    }
+  ],
+  "questions": [
+    {
+      "id": "st-001",
+      "type": "qcm",
+      "question": "Selon quel principe fonctionne une pile (stack) ?",
+      "choix": ["LIFO (dernier entré, premier sorti)", "FIFO (premier entré, premier sorti)", "Aléatoire", "Trié par valeur"],
+      "reponse": 0,
+      "explication": "Une pile suit le principe LIFO : Last In, First Out. Le dernier élément empillé (push) est le premier dépilé (pop), comme une pile d'assiettes.",
+      "difficulte": "facile",
+      "chapitreId": "ch1"
+    },
+    {
+      "id": "st-002",
+      "type": "qcm",
+      "question": "Selon quel principe fonctionne une file (queue) ?",
+      "choix": ["FIFO (premier entré, premier sorti)", "LIFO (dernier entré, premier sorti)", "Aléatoire", "Trié par clé"],
+      "reponse": 0,
+      "explication": "Une file suit le principe FIFO : First In, First Out. Le premier élément entré (enfile, push) est le premier sorti (défile, pop), comme une file d'attente.",
+      "difficulte": "facile",
+      "chapitreId": "ch1"
+    },
+    {
+      "id": "st-003",
+      "type": "qcm",
+      "question": "Quelles opérations s'effectuent en O(1) sur une pile bien implémentée ?",
+      "choix": ["Empiler et dépiler", "Empiler uniquement", "Dépiler uniquement", "Aucune de ces deux"],
+      "reponse": 0,
+      "explication": "Les opérations push (empiler) et pop (dépiler) agissent uniquement sur le sommet de la pile, donc en O(1). La consultation du sommet (peek/top) est aussi en O(1).",
+      "difficulte": "moyen",
+      "chapitreId": "ch1"
+    },
+    {
+      "id": "st-004",
+      "type": "qcm",
+      "question": "Quelle est la hauteur d'un arbre binaire équilibré contenant n nœuds ?",
+      "choix": ["O(log n)", "O(n)", "O(1)", "O(n log n)"],
+      "reponse": 0,
+      "explication": "Dans un arbre binaire équilibré (ex. AVL, rouge-noir), chaque niveau double approximativement le nombre de nœuds, donc la hauteur est logarithmique : O(log n).",
+      "difficulte": "moyen",
+      "chapitreId": "ch2"
+    },
+    {
+      "id": "st-005",
+      "type": "qcm",
+      "question": "Que produit le parcours infixe d'un arbre binaire de recherche (ABR) ?",
+      "choix": ["Les clés en ordre croissant", "Les clés en ordre décroissant", "Un ordre aléatoire", "L'ordre d'insertion"],
+      "reponse": 0,
+      "explication": "Le parcours infixe (gauche → nœud → droit) visite les clés d'un ABR en ordre croissant, car tout sous-arbre gauche contient des clés plus petites et tout sous-arbre droit des clés plus grandes.",
+      "difficulte": "difficile",
+      "chapitreId": "ch2"
+    },
+    {
+      "id": "st-006",
+      "type": "qcm",
+      "question": "Quel est le nombre maximal de nœuds à profondeur k dans un arbre binaire (la racine étant à la profondeur 0) ?",
+      "choix": ["2ᵏ", "2·k", "k²", "k+1"],
+      "reponse": 0,
+      "explication": "À la profondeur k, le nombre maximal de nœuds est 2ᵏ (la racine à k=0 a 1 = 2⁰ nœud, ses 2 enfants à k=1, 4 petits-enfants à k=2, etc.).",
+      "difficulte": "moyen",
+      "chapitreId": "ch2"
+    },
+    {
+      "id": "st-007",
+      "type": "qcm",
+      "question": "Quelle est la complexité moyenne d'une recherche dans une table de hachage bien dimensionnée ?",
+      "choix": ["O(1)", "O(n)", "O(log n)", "O(n log n)"],
+      "reponse": 0,
+      "explication": "Avec une bonne fonction de hachage et un facteur de charge raisonnable, la recherche, l'insertion et la suppression sont en O(1) en moyenne. Le pire cas peut atteindre O(n) si toutes les clés entrent en collision.",
+      "difficulte": "moyen",
+      "chapitreId": "ch3"
+    },
+    {
+      "id": "st-008",
+      "type": "vrai_faux",
+      "question": "Une pile fonctionne selon le principe LIFO (dernier entré, premier sorti).",
+      "choix": ["Vrai", "Faux"],
+      "reponse": 0,
+      "explication": "Vrai. LIFO = Last In, First Out : le dernier élément empillé est le premier à être dépilé. C'est le principe d'une pile d'assiettes.",
+      "difficulte": "facile",
+      "chapitreId": "ch1"
+    },
+    {
+      "id": "st-009",
+      "type": "vrai_faux",
+      "question": "Le parcours infixe d'un arbre binaire de recherche produit les clés en ordre croissant.",
+      "choix": ["Vrai", "Faux"],
+      "reponse": 0,
+      "explication": "Vrai. Grâce à la propriété des ABR (clés gauches < nœud < clés droites), le parcours infixe (gauche, nœud, droit) visite les clés en ordre croissant.",
+      "difficulte": "moyen",
+      "chapitreId": "ch2"
+    },
+    {
+      "id": "st-010",
+      "type": "vrai_faux",
+      "question": "Le pire cas d'une recherche dans une table de hachage est en O(1).",
+      "choix": ["Vrai", "Faux"],
+      "reponse": 1,
+      "explication": "Faux. Le pire cas est O(n) : si la fonction de hachage est mauvaise ou que toutes les clés entrent en collision, on se retrouve avec une seule liste de n éléments à parcourir. Le cas moyen seulement est en O(1).",
+      "difficulte": "difficile",
+      "chapitreId": "ch3"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "st-fc1",
+      "recto": "Principe d'une pile (stack) ?",
+      "verso": "LIFO : Last In, First Out. Le dernier élément empillé est le premier dépilé (push/pop).",
+      "chapitreId": "ch1"
+    },
+    {
+      "id": "st-fc2",
+      "recto": "Principe d'une file (queue) ?",
+      "verso": "FIFO : First In, First Out. Le premier élément entré est le premier à sortir (enqueue/dequeue).",
+      "chapitreId": "ch1"
+    },
+    {
+      "id": "st-fc3",
+      "recto": "Définition d'un ABR (arbre binaire de recherche) ?",
+      "verso": "Pour tout nœud : clés du sous-arbre gauche < clé du nœud < clés du sous-arbre droit.",
+      "chapitreId": "ch2"
+    },
+    {
+      "id": "st-fc4",
+      "recto": "Complexité de la recherche dans un ABR équilibré ?",
+      "verso": "O(log n) si l'arbre est équilibré ; O(n) dans le pire cas (arbre dégénéré en liste).",
+      "chapitreId": "ch2"
+    },
+    {
+      "id": "st-fc5",
+      "recto": "Principe d'une table de hachage ?",
+      "verso": "Une fonction de hachage associe à chaque clé un indice dans un tableau, permettant un accès moyen en O(1) à la valeur associée.",
+      "chapitreId": "ch3"
+    },
+    {
+      "id": "st-fc6",
+      "recto": "Qu'est-ce qu'une collision dans une table de hachage ?",
+      "verso": "Deux clés distinctes ayant le même hash. On la gère par chaînage (listes) ou par adressage ouvert (sondage).",
+      "chapitreId": "ch3"
+    }
+  ]
+}

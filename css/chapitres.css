@@ -1,0 +1,13 @@
+/* ==========================================================================
+   RevISE — Chapitres : page de sélection des chapitres + configuration quiz
+   (Les composants partagés .panel, .accordion, .row, .seg, .field sont dans common.css)
+   ========================================================================== */
+
+/* Tag de sélection de module */
+[data-selmark] {
+  animation: pulse-soft 1.5s ease-in-out infinite;
+}
+@keyframes pulse-soft {
+  0%, 100% { opacity: 1; }
+  50% { opacity: .7; }
+}

@@ -1,0 +1,152 @@
+{
+  "id": "financial-math",
+  "nom": "Mathématiques Financières",
+  "subjectId": "maths",
+  "description": "Intérêts simples et composés, actualisation, capitalisation, annuités et tableaux d'amortissement.",
+  "difficulte": "moyen",
+  "chapitres": [
+    { "id": "ch1", "titre": "Intérêts simples et composés", "description": "Définition de l'intérêt simple et composé, formules de calcul, comparaison, capitalisation annuelle et fractionnée." },
+    { "id": "ch2", "titre": "Actualisation et capitalisation", "description": "Valeur actuelle et valeur acquise, taux d'actualisation, équivalence de capitaux, taux nominaux et taux effectifs." },
+    { "id": "ch3", "titre": "Annutés et emprunts", "description": "Annutés constantes, valeur actuelle et acquise d'une suite d'annuités, tableau d'amortissement d'un emprunt, amortissement constant et dégressif." }
+  ],
+  "questions": [
+    {
+      "id": "mf-01",
+      "type": "qcm",
+      "question": "Quelle est la formule de l'intérêt simple I produit par un capital C placé au taux annuel t pendant n années ?",
+      "choix": ["I = C × t × n", "I = C × (1 + t)ⁿ", "I = C × t / n", "I = C × (1 + t × n)"],
+      "reponse": 0,
+      "explication": "L'intérêt simple se calcule par I = C × t × n, où C est le capital, t le taux (en décimal) et n la durée. La valeur acquise est alors VA = C + I = C(1 + t·n).",
+      "difficulte": "facile",
+      "chapitreId": "ch1"
+    },
+    {
+      "id": "mf-02",
+      "type": "qcm",
+      "question": "Un capital de 10 000 € placé à 5 % par an pendant 2 ans (intérêts composés) donne une valeur acquise de :",
+      "choix": ["11 025 €", "11 000 €", "10 500 €", "10 250 €"],
+      "reponse": 0,
+      "explication": "VA = C(1 + t)ⁿ = 10 000 × (1,05)² = 10 000 × 1,1025 = 11 025 €. Avec des intérêts simples, on aurait obtenu 11 000 € seulement.",
+      "difficulte": "moyen",
+      "chapitreId": "ch1"
+    },
+    {
+      "id": "mf-03",
+      "type": "qcm",
+      "question": "Quel est le taux effectif annuel correspondant à un taux nominal de 12 % capitalisé mensuellement ?",
+      "choix": ["≈ 12,68 %", "12,00 %", "≈ 12,36 %", "≈ 13,00 %"],
+      "reponse": 0,
+      "explication": "Taux effectif = (1 + t_nominal/m)^m − 1 = (1 + 0,12/12)^12 − 1 = (1,01)^12 − 1 ≈ 0,1268 = 12,68 %. Il est toujours supérieur au taux nominal quand m > 1.",
+      "difficulte": "difficile",
+      "chapitreId": "ch2"
+    },
+    {
+      "id": "mf-04",
+      "type": "qcm",
+      "question": "Quelle est la valeur actuelle (VA) d'un capital de 5 000 € à recevoir dans 3 ans, actualisé au taux de 8 % ?",
+      "choix": ["≈ 3 969,16 €", "≈ 4 000 €", "≈ 3 500 €", "≈ 5 000 €"],
+      "reponse": 0,
+      "explication": "VA = C / (1 + t)ⁿ = 5 000 / (1,08)³ = 5 000 / 1,259712 ≈ 3 969,16 €. L'actualisation ramène un capital futur à sa valeur présente.",
+      "difficulte": "moyen",
+      "chapitreId": "ch2"
+    },
+    {
+      "id": "mf-05",
+      "type": "qcm",
+      "question": "Deux capitaux sont équivalents à une date donnée si :",
+      "choix": ["Leurs valeurs actuelles à cette date sont égales", "Ils ont la même valeur nominale", "Leurs durées de placement sont identiques", "Leurs taux d'intérêt sont identiques"],
+      "reponse": 0,
+      "explication": "Deux capitaux sont équivalents à une date donnée si, actualisés au même taux, ils ont la même valeur à cette date. Cela permet de comparer des flux à des dates différentes.",
+      "difficulte": "moyen",
+      "chapitreId": "ch2"
+    },
+    {
+      "id": "mf-06",
+      "type": "qcm",
+      "question": "La valeur actuelle V₀ d'une suite d'annuités constantes A versées en fin de période pendant n périodes au taux t vaut :",
+      "choix": ["V₀ = A × (1 − (1+t)⁻ⁿ) / t", "V₀ = A × (1+t)ⁿ / t", "V₀ = A × n × (1+t)", "V₀ = A × t × (1+t)ⁿ"],
+      "reponse": 0,
+      "explication": "C'est la formule classique de l'actualisation d'une annuité constante : V₀ = A × [1 − (1+t)⁻ⁿ] / t. C'est la somme d'une suite géométrique de raison 1/(1+t).",
+      "difficulte": "difficile",
+      "chapitreId": "ch3"
+    },
+    {
+      "id": "mf-07",
+      "type": "qcm",
+      "question": "Dans un tableau d'amortissement par annuités constantes, comment évolue la part d'amortissement du capital au fil du temps ?",
+      "choix": ["Elle augmente", "Elle diminue", "Elle reste constante", "Elle fluctue aléatoirement"],
+      "reponse": 0,
+      "explication": "Avec des annuités constantes, la part d'intérêts diminue (car le capital restant dû diminue) et la part d'amortissement du capital augmente progressivement. L'annuité totale (intérêts + amortissement) reste constante.",
+      "difficulte": "difficile",
+      "chapitreId": "ch3"
+    },
+    {
+      "id": "mf-08",
+      "type": "vrai_faux",
+      "question": "Les intérêts composés produisent un rendement supérieur aux intérêts simples pour la même durée et le même taux.",
+      "choix": ["Vrai", "Faux"],
+      "reponse": 0,
+      "explication": "Vrai. En intérêts composés, les intérêts générés sont réinvestis et produisent eux-mêmes des intérêts (effet boule de neige). En intérêts simples, les intérêts sont calculés uniquement sur le capital initial.",
+      "difficulte": "facile",
+      "chapitreId": "ch1"
+    },
+    {
+      "id": "mf-09",
+      "type": "vrai_faux",
+      "question": "Le taux effectif est toujours inférieur ou égal au taux nominal pour un même placement.",
+      "choix": ["Vrai", "Faux"],
+      "reponse": 1,
+      "explication": "Faux. Le taux effectif est toujours supérieur ou égal au taux nominal quand la capitalisation est plus fréquente qu'annuelle. Ex. : taux nominal 12 % mensuel → taux effectif ≈ 12,68 %.",
+      "difficulte": "moyen",
+      "chapitreId": "ch2"
+    },
+    {
+      "id": "mf-10",
+      "type": "vrai_faux",
+      "question": "Dans un remboursement par amortissement constant, les annuités totales sont constantes d'une période à l'autre.",
+      "choix": ["Vrai", "Faux"],
+      "reponse": 1,
+      "explication": "Faux. En amortissement constant, la part de capital remboursée est fixe mais les intérêts diminuent (capital restant dû décroissant), donc les annuités totales diminuent au fil du temps. C'est l'inverse des annuités constantes.",
+      "difficulte": "difficile",
+      "chapitreId": "ch3"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "mf-fc1",
+      "recto": "Formule de l'intérêt simple ?",
+      "verso": "I = C × t × n. Valeur acquise : VA = C × (1 + t × n).",
+      "chapitreId": "ch1"
+    },
+    {
+      "id": "mf-fc2",
+      "recto": "Formule de la valeur acquise en intérêts composés ?",
+      "verso": "VA = C × (1 + t)ⁿ, où t est le taux par période et n le nombre de périodes.",
+      "chapitreId": "ch1"
+    },
+    {
+      "id": "mf-fc3",
+      "recto": "Comment convertir un taux nominal en taux effectif ?",
+      "verso": "Taux effectif = (1 + t_nominal/m)^m − 1, où m est le nombre de périodes de capitalisation par an.",
+      "chapitreId": "ch2"
+    },
+    {
+      "id": "mf-fc4",
+      "recto": "Qu'est-ce que la valeur actuelle d'un capital futur ?",
+      "verso": "VA = C / (1 + t)ⁿ : c'est la valeur aujourd'hui d'un capital C disponible dans n périodes, actualisé au taux t.",
+      "chapitreId": "ch2"
+    },
+    {
+      "id": "mf-fc5",
+      "recto": "Valeur actuelle d'une annuité constante A pendant n périodes au taux t ?",
+      "verso": "V₀ = A × [1 − (1+t)⁻ⁿ] / t. C'est la formule fondamentale pour calculer le montant d'un emprunt.",
+      "chapitreId": "ch3"
+    },
+    {
+      "id": "mf-fc6",
+      "recto": "Différence entre annuités constantes et amortissement constant ?",
+      "verso": "Annuités constantes : même paiement total chaque période (intérêts ↓, amortissement ↑). Amortissement constant : même part de capital remboursée (annuités ↓ au fil du temps).",
+      "chapitreId": "ch3"
+    }
+  ]
+}

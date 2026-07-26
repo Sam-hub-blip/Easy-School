@@ -1,0 +1,164 @@
+{
+  "id": "analysis-2",
+  "nom": "Analyse II — Intégrales & Séries",
+  "subjectId": "maths-s2",
+  "description": "Primitives, calcul intégral, techniques d'intégration, séries numériques et convergence : le cœur de l'analyse post-bac.",
+  "difficulte": "difficile",
+  "chapitres": [
+    {
+      "id": "ch1",
+      "titre": "Primitives",
+      "description": "Définition d'une primitive, primitives usuelles et linéarité du calcul primitive."
+    },
+    {
+      "id": "ch2",
+      "titre": "Intégrales et techniques d'intégration",
+      "description": "Intégrale de Riemann, théorème fondamental, intégration par parties et changement de variable."
+    },
+    {
+      "id": "ch3",
+      "titre": "Séries et suites",
+      "description": "Convergence des séries numériques, séries géométriques, critères de Riemann et de d'Alembert."
+    }
+  ],
+  "questions": [
+    {
+      "id": "an2-001",
+      "type": "qcm",
+      "question": "Quelle est la primitive de x ?",
+      "choix": ["x²/2", "2x", "1", "x²"],
+      "reponse": 0,
+      "explication": "La primitive de x est x²/2 + C. On applique la règle xⁿ → xⁿ⁺¹/(n+1) avec n = 1.",
+      "difficulte": "facile",
+      "chapitreId": "ch1"
+    },
+    {
+      "id": "an2-002",
+      "type": "qcm",
+      "question": "Quelle est une primitive de cos(x) ?",
+      "choix": ["sin(x)", "-sin(x)", "-cos(x)", "tan(x)"],
+      "reponse": 0,
+      "explication": "La dérivée de sin(x) est cos(x), donc une primitive de cos(x) est sin(x) + C.",
+      "difficulte": "facile",
+      "chapitreId": "ch1"
+    },
+    {
+      "id": "an2-003",
+      "type": "qcm",
+      "question": "Que vaut l'intégrale ∫₀¹ x dx ?",
+      "choix": ["1/2", "1", "0", "2"],
+      "reponse": 0,
+      "explication": "∫₀¹ x dx = [x²/2]₀¹ = 1²/2 − 0²/2 = 1/2. Les quatre choix sont distincts.",
+      "difficulte": "moyen",
+      "chapitreId": "ch2"
+    },
+    {
+      "id": "an2-004",
+      "type": "qcm",
+      "question": "Quelle est la primitive de 1/x (pour x ≠ 0) ?",
+      "choix": ["ln|x| + C", "1/x² + C", "-1/x² + C", "x·ln(x) + C"],
+      "reponse": 0,
+      "explication": "La dérivée de ln|x| est 1/x, donc une primitive de 1/x est ln|x| + C (valable sur ℝ*).",
+      "difficulte": "moyen",
+      "chapitreId": "ch2"
+    },
+    {
+      "id": "an2-005",
+      "type": "qcm",
+      "question": "À l'aide d'une intégration par parties, que vaut ∫ x·eˣ dx ?",
+      "choix": ["eˣ(x−1) + C", "eˣ(x+1) + C", "x·eˣ + C", "eˣ + C"],
+      "reponse": 0,
+      "explication": "Avec u = x et dv = eˣ dx, on a du = dx et v = eˣ. Donc ∫x·eˣ dx = x·eˣ − ∫eˣ dx = x·eˣ − eˣ = eˣ(x−1) + C.",
+      "difficulte": "difficile",
+      "chapitreId": "ch2"
+    },
+    {
+      "id": "an2-006",
+      "type": "qcm",
+      "question": "Vers quelle valeur converge la série géométrique Σₙ₌₀^∞ (1/2)ⁿ ?",
+      "choix": ["2", "1", "1/2", "Diverge"],
+      "reponse": 0,
+      "explication": "Pour |r| < 1, Σₙ₌₀^∞ rⁿ = 1/(1−r). Ici r = 1/2, donc la somme vaut 1/(1−1/2) = 2.",
+      "difficulte": "moyen",
+      "chapitreId": "ch3"
+    },
+    {
+      "id": "an2-007",
+      "type": "qcm",
+      "question": "Quelle est la nature de la série harmonique Σₙ₌₁^∞ 1/n ?",
+      "choix": ["Diverge vers +∞", "Converge vers 1", "Converge vers e", "Diverge vers −∞"],
+      "reponse": 0,
+      "explication": "La série harmonique Σ1/n diverge vers +∞ (bien que son terme général tende vers 0). On peut le prouver en regroupant les termes par blocs de longueurs 2ᵏ pour minorer la somme.",
+      "difficulte": "difficile",
+      "chapitreId": "ch3"
+    },
+    {
+      "id": "an2-008",
+      "type": "vrai_faux",
+      "question": "Toute fonction continue sur un intervalle de ℝ admet une primitive.",
+      "choix": ["Vrai", "Faux"],
+      "reponse": 0,
+      "explication": "Vrai. C'est un théorème fondamental : si f est continue sur un intervalle I, alors f admet une primitive sur I. La primitive F(x) = ∫ₐˣ f(t) dt en est un exemple explicite.",
+      "difficulte": "facile",
+      "chapitreId": "ch1"
+    },
+    {
+      "id": "an2-009",
+      "type": "vrai_faux",
+      "question": "L'intégrale d'une fonction constante est linéaire en x.",
+      "choix": ["Vrai", "Faux"],
+      "reponse": 0,
+      "explication": "Vrai. ∫a dx = a·x + C, qui est bien une fonction linéaire en x (de pente a).",
+      "difficulte": "moyen",
+      "chapitreId": "ch2"
+    },
+    {
+      "id": "an2-010",
+      "type": "vrai_faux",
+      "question": "La série harmonique Σₙ₌₁^∞ 1/n converge.",
+      "choix": ["Vrai", "Faux"],
+      "reponse": 1,
+      "explication": "Faux. Bien que le terme général 1/n tende vers 0, la série harmonique diverge (sa somme vaut +∞). La condition uₙ → 0 est nécessaire mais non suffisante pour la convergence.",
+      "difficulte": "difficile",
+      "chapitreId": "ch3"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "an2-fc1",
+      "recto": "Primitive de xⁿ (avec n ≠ −1) ?",
+      "verso": "xⁿ⁺¹/(n+1) + C.",
+      "chapitreId": "ch1"
+    },
+    {
+      "id": "an2-fc2",
+      "recto": "Primitive de eˣ ?",
+      "verso": "eˣ + C.",
+      "chapitreId": "ch1"
+    },
+    {
+      "id": "an2-fc3",
+      "recto": "Formule de ∫1/x dx (x ≠ 0) ?",
+      "verso": "ln|x| + C.",
+      "chapitreId": "ch2"
+    },
+    {
+      "id": "an2-fc4",
+      "recto": "Formule de l'intégration par parties ?",
+      "verso": "∫u dv = uv − ∫v du.",
+      "chapitreId": "ch2"
+    },
+    {
+      "id": "an2-fc5",
+      "recto": "Somme d'une série géométrique convergente ?",
+      "verso": "Pour |r| < 1 : Σₙ₌₀^∞ rⁿ = 1/(1−r).",
+      "chapitreId": "ch3"
+    },
+    {
+      "id": "an2-fc6",
+      "recto": "Critère de Riemann pour Σ1/nᵅ ?",
+      "verso": "La série Σ1/nᵅ converge si et seulement si α > 1.",
+      "chapitreId": "ch3"
+    }
+  ]
+}

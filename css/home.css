@@ -1,0 +1,65 @@
+/* ==========================================================================
+   RevISE — Home page: search bar, empty state
+   ========================================================================== */
+
+/* ---------- Barre de recherche (index.html) ---------- */
+.search-bar {
+  position: relative;
+  display: flex;
+  align-items: center;
+  max-width: 520px;
+}
+.search-bar__icon {
+  position: absolute;
+  left: .85rem;
+  display: flex;
+  color: var(--fg-muted);
+  pointer-events: none;
+}
+.search-bar__icon svg { width: 18px; height: 18px; }
+.search-bar__input {
+  width: 100%;
+  padding: .7rem .9rem .7rem 2.6rem;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  background: var(--bg-elev);
+  color: var(--fg);
+  font-size: .95rem;
+  transition: border-color .15s, box-shadow .15s;
+  -webkit-appearance: none;
+  appearance: none;
+}
+/* Masque la croix native du type=search pour éviter doublon avec notre bouton clear */
+.search-bar__input::-webkit-search-decoration,
+.search-bar__input::-webkit-search-cancel-button,
+.search-bar__input::-webkit-search-results-button,
+.search-bar__input::-webkit-search-results-decoration { display: none; }
+.search-bar__input:focus {
+  outline: none;
+  border-color: var(--accent-emerald);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent-emerald) 18%, transparent);
+}
+.search-bar__input::placeholder { color: var(--fg-subtle); }
+.search-bar__clear {
+  position: absolute;
+  right: .6rem;
+  width: 30px; height: 30px;
+  border-radius: 50%;
+  border: none;
+  background: var(--muted);
+  color: var(--fg-muted);
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  transition: background-color .15s, color .15s;
+}
+.search-bar__clear svg { width: 14px; height: 14px; }
+.search-bar__clear:hover { background: var(--border-strong); color: var(--fg); }
+
+/* État "aucun résultat" pour la recherche de matières */
+.search-empty {
+  text-align: center;
+  padding: 2.5rem 1rem;
+  color: var(--fg-muted);
+}
+.search-empty svg { width: 40px; height: 40px; margin: 0 auto .5rem; color: var(--fg-subtle); }
